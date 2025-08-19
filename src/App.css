@@ -1,0 +1,155 @@
+/* Base Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background Image Container */
+.bg-image {
+  background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Weather Box */
+.weather-box {
+  width: 30%;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+  color: #000;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  margin-left: 30%;
+}
+
+/* Heading Styles */
+.weather-box h1 {
+  font-size: 40px;
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+.weather-box h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.weather-box h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.weather-box p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Form Layout */
+.weather-box form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.weather-box input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.weather-box button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.weather-box button:hover {
+  background-color: #0056b3;
+}
+
+/* Weather Icon */
+.weather-box img {
+  width: 80px;
+  height: 80px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+  .bg-image {
+    justify-content: flex-start;
+    padding: 20px;
+  }
+
+  .weather-box {
+    width: 90%;
+    padding: 20px;
+    margin-left: 5%;
+    margin-right: 0;
+    border-radius: 15px;
+  }
+
+  .weather-box form {
+    flex-direction: column; /* Stack vertically */
+    gap: 10px;
+  }
+
+  .weather-box input[type="text"],
+  .weather-box button {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .weather-box h1 {
+    font-size: 28px;
+  }
+
+  .weather-box h2 {
+    font-size: 24px;
+  }
+
+  .weather-box h3 {
+    font-size: 20px;
+  }
+
+  .weather-box p {
+    font-size: 16px;
+  }
+
+  .weather-box img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Footer Name Style */
+.footer {
+  position: fixed;
+  bottom: 10px;    
+  width: 100%;
+  text-align: center;
+  font-family: 'Brush Script MT', cursive;
+  font-size: 24px;
+  color: #000000;
+  letter-spacing: 2px;
+  user-select: none;
+  pointer-events: none; 
+  z-index: 1000;
+  text-shadow: 0 0 5px rgba(255, 215, 0, 0.7);
+}
